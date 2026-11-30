@@ -24,5 +24,5 @@ To become a skilled Embedded Systems Engineer and develop innovative real-world 
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/mdrizwanansari3894-afk
+- GitHub: https://github.com/mdrizwanansari3894-afk/Md-Rizwan-Ansari
 -
